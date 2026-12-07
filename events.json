@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:22:04Z",
+ "updated": "2026-12-07T13:20:24Z",
  "events": [
   {
    "start": "2026-07-10",
@@ -258,15 +258,6 @@
    "uid": "planlama-2026-031-20261205@erhunk",
    "status": "CONFIRMED",
    "summary": "Dünya Toprak Günü | Bölgesel Etkinlik"
-  },
-  {
-   "start": "2026-12-07T16:00:00Z",
-   "allDay": false,
-   "end": "2026-12-07T19:00:00Z",
-   "uid": "planlama-2026-032-20261207@erhunk",
-   "location": "Gastro Sanayi",
-   "status": "CONFIRMED",
-   "summary": "Gastro Sanayi | Kulüp Toplantı #21"
   },
   {
    "start": "2026-12-14T16:00:00Z",
