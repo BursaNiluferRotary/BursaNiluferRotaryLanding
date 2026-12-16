@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:01:35Z",
+ "updated": "2026-12-16T14:20:25Z",
  "events": [
   {
    "start": "2026-07-10",
@@ -327,14 +327,6 @@
    "location": "Kalder",
    "status": "CONFIRMED",
    "summary": "Kalder | Kulüp Toplantı #27"
-  },
-  {
-   "start": "2027-01-30",
-   "allDay": true,
-   "end": "2027-02-01",
-   "uid": "planlama-2026-041-20270130@erhunk",
-   "status": "CONFIRMED",
-   "summary": "Gezi - Kapadokya veya Mardin | Kulüp Etkinliği"
   },
   {
    "start": "2027-02-01T16:00:00Z",
