@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:46:31Z",
+ "updated": "2026-12-17T19:44:15Z",
  "events": [
   {
    "start": "2026-07-10",
@@ -109,17 +109,17 @@
    "start": "2026-09-13",
    "allDay": true,
    "end": "2026-09-14",
-   "uid": "planlama-2026-016-20260924@erhunk",
+   "uid": "planlama-2026-014-20260914@erhunk",
    "status": "CONFIRMED",
-   "summary": "Dünya Temiz Nehirler Günü | Bölgesel Etkinlik"
+   "summary": "Dünya Temizlik Haftası Etkinliği | Bölgesel Etkinlik & Toplantı #10"
   },
   {
    "start": "2026-09-13",
    "allDay": true,
    "end": "2026-09-14",
-   "uid": "planlama-2026-014-20260914@erhunk",
+   "uid": "planlama-2026-016-20260924@erhunk",
    "status": "CONFIRMED",
-   "summary": "Dünya Temizlik Haftası Etkinliği | Bölgesel Etkinlik & Toplantı #10"
+   "summary": "Dünya Temiz Nehirler Günü | Bölgesel Etkinlik"
   },
   {
    "start": "2026-09-20T07:00:00Z",
@@ -286,13 +286,12 @@
    "summary": "Yılbaşı Yemeği | Kulüp Toplantı #23"
   },
   {
-   "start": "2027-01-04T16:00:00Z",
+   "start": "2026-12-28T16:00:00Z",
    "allDay": false,
-   "end": "2027-01-04T19:00:00Z",
-   "uid": "planlama-2026-036-20270104@erhunk",
-   "location": "Kalder",
+   "end": "2026-12-28T18:00:00Z",
+   "uid": "1ppn11umqe63m7l9tqifrf0e4d@google.com",
    "status": "CONFIRMED",
-   "summary": "Kalder | Kulüp Toplantı #24"
+   "summary": "Gastor Sanayi Kulüp Toplantısı"
   },
   {
    "start": "2027-01-11T16:00:00Z",
